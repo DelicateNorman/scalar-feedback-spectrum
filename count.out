@@ -1,0 +1,13 @@
+linear coefficient prediction 0.15278471354343895
+H=16 T=11.3696801 N=28 winding=28 max_angle_step=0.6291 linear=0.12886106
+H=32 T=21.8345180 N=107 winding=107 max_angle_step=1.1717 linear=0.10147212
+H=64 T=42.4659564 N=423 winding=423 max_angle_step=2.2854 linear=0.12481925
+H=128 T=83.4578392 N=1677 winding=1677 max_angle_step=1.9110 linear=0.13245099
+H=256 T=165.1857745 N=6676 winding=6676 max_angle_step=2.5486 linear=0.13990199
+H=512 T=328.3956037 N=26635 winding=26635 max_angle_step=2.7945 linear=0.14503835
+phase only H=1024 linear=0.14749858
+phase only H=8192 linear=0.15093587
+phase only H=65536 linear=0.15217383
+phase only H=524288 linear=0.15257894
+phase only H=4194304 linear=0.15271343
+doubled phase contribution rejected
